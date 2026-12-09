@@ -1,0 +1,94 @@
+{
+  "titulo": "Inchcape Perú — Segmentación de Portafolio Automotor",
+  "descripcion": "",
+  "modalidad": "segmentacion",
+  "campos": [
+    {
+      "columna": "potencia_hp",
+      "etiqueta": "potencia_hp",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 114.86
+    },
+    {
+      "columna": "cilindrada_l",
+      "etiqueta": "cilindrada_l",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 1.5
+    },
+    {
+      "columna": "cilindros",
+      "etiqueta": "cilindros",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 4.0
+    },
+    {
+      "columna": "consumo_l_100km",
+      "etiqueta": "consumo_l_100km",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 7.84
+    },
+    {
+      "columna": "emisiones_co2_g_km",
+      "etiqueta": "emisiones_co2_g_km",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 168.23
+    },
+    {
+      "columna": "dias_stock",
+      "etiqueta": "dias_stock",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 89.39
+    },
+    {
+      "columna": "descuento_pct",
+      "etiqueta": "descuento_pct",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 0.06
+    },
+    {
+      "columna": "precio_lista_soles",
+      "etiqueta": "precio_lista_soles",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 91647.21
+    },
+    {
+      "columna": "stock_disponible",
+      "etiqueta": "stock_disponible",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 22.29
+    }
+  ],
+  "segmentacion": {
+    "segmentos": {
+      "0": {
+        "nombre": "EDITAR: nombre del segmento 0",
+        "accion": "EDITAR: acción sugerida",
+        "tamano_en_entrenamiento": 42
+      },
+      "1": {
+        "nombre": "EDITAR: nombre del segmento 1",
+        "accion": "EDITAR: acción sugerida",
+        "tamano_en_entrenamiento": 37
+      },
+      "2": {
+        "nombre": "EDITAR: nombre del segmento 2",
+        "accion": "EDITAR: acción sugerida",
+        "tamano_en_entrenamiento": 59
+      },
+      "3": {
+        "nombre": "EDITAR: nombre del segmento 3",
+        "accion": "EDITAR: acción sugerida",
+        "tamano_en_entrenamiento": 28
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+artifact_path: /content/mlruns/1/models/m-3e06baba04c94c088d1dc91fd8bc9807/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-3e06baba04c94c088d1dc91fd8bc9807
+model_size_bytes: 5429
+model_uuid: m-3e06baba04c94c088d1dc91fd8bc9807
+prompts: null
+run_id: 7f88f0038f7d4c66986550d8c1858444
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "potencia_hp", "required": true}, {"type":
+    "double", "name": "cilindrada_l", "required": true}, {"type": "double", "name":
+    "cilindros", "required": true}, {"type": "double", "name": "consumo_l_100km",
+    "required": true}, {"type": "double", "name": "emisiones_co2_g_km", "required":
+    true}, {"type": "double", "name": "dias_stock", "required": true}, {"type": "double",
+    "name": "descuento_pct", "required": true}, {"type": "double", "name": "precio_lista_soles",
+    "required": true}, {"type": "double", "name": "stock_disponible", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-08 01:53:00.942890'
